@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界思想家全史</title>
+<meta name="claude:search" content="一个中英双语网页，介绍从古代到今天世界各地四百多位思想家、哲学家、科学家、发明家、医学家、经济学家和作家，以及他们如何改变世界。分为时间轴、人物、大事与故事、领域、地区、人物关系图、世界地图、思想史专题、讲解视频和图表等标签页，点开任何人物可读生平、故事、核心思想、代表作和影响，看图片和视频，并在弹窗中阅读维基百科。明亮的配色，适合手机阅读，类似人物年表、名人百科或思想史图谱。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f3f4f8;--ink:#171923;--ink2:#555b6e;--line:#dfe2ea;--acc:#c62828;--hd:#1f2a6b;--card:#ffffff;--shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.05)}
+:root.dark{color-scheme:dark;--bg:#121420;--bg2:#1c1f2e;--ink:#eceef5;--ink2:#a9aec2;--line:#323650;--acc:#ff6b5e;--hd:#1a2152;--card:#181b29;--shadow:none}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;overflow-x:clip;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+h1,h2,h3,h4,.serif{font-family:"Noto Serif SC","Songti SC","STSong",serif}
+a{color:var(--acc)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header.top{background:var(--hd);color:#fff}
+header.top .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-top:calc(18px + env(safe-area-inset-top));padding-bottom:14px}
+header.top h1{margin:0;font-size:clamp(30px,7vw,48px);line-height:1.05;font-weight:900;letter-spacing:.04em}
+header.top p{margin:6px 0 0;font-size:14px;opacity:.9}
+#themeBtn{flex:none;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:6px;padding-bottom:6px}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs button{flex:none;border:0;background:transparent;padding:10px 13px;min-height:44px;border-radius:10px;font-size:16px;font-weight:500;color:var(--ink2)}
+nav.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+section.view{display:none;padding:20px 0 24px}
+section.view.on{display:block}
+h2{font-size:clamp(26px,5vw,36px);line-height:1.12;margin:8px 0 6px}
+h3{font-size:19px;margin:18px 0 6px}
+.lead{color:var(--ink2);margin:0 0 12px;max-width:70ch}
+.small{font-size:13px;color:var(--ink2)}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--bg2);border-radius:14px;padding:12px}
+.stat b{display:block;font:900 clamp(24px,6vw,36px)/1 "Noto Serif SC",serif;color:var(--hd)}
+:root.dark .stat b{color:#9fb0ff}
+.stat span{font-size:13px;color:var(--ink2)}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .stat:last-child{grid-column:1/-1}}
+.river{display:flex;gap:3px;margin:10px 0 4px;align-items:stretch}
+.river button{border:0;color:#fff;border-radius:10px;padding:10px 8px;text-align:left;min-height:96px;display:flex;flex-direction:column;justify-content:space-between}
+.river b{font:900 17px/1.15 "Noto Serif SC",serif}
+.river i{font-style:normal;font-size:12px;opacity:.92}
+.river em{font-style:normal;font:900 22px/1 "Noto Serif SC",serif}
+@media(max-width:700px){.river{flex-wrap:wrap}.river button{flex:1 1 30%!important;min-height:78px}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ink2);margin:6px 0 0}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:5px;vertical-align:-1px}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.gcard{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);border-top:5px solid var(--c)}
+.gcard h4{margin:0 0 2px;font-size:19px;line-height:1.3}
+.gcard p{margin:6px 0;font-size:14px;color:var(--ink2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;min-height:36px;font-size:14px}
+.chip.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.dot::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tools input,.tools select{font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.tools input{flex:1 1 220px}
+.tools select{flex:0 1 auto;max-width:100%}
+.count{font-size:13px;color:var(--ink2);margin:4px 0 8px}
+.ghead{margin:22px 0 8px;font:700 18px/1.3 "Noto Serif SC",serif;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ghead::before{content:"";width:6px;height:20px;border-radius:3px;background:var(--c)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:8px}
+.pcard{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;padding:10px 12px;background:var(--card);text-align:left;width:100%;display:block;box-shadow:var(--shadow)}
+.pcard .pn{font:700 18px/1.3 "Noto Serif SC",serif}
+.pcard .pn small{font:400 13px "Noto Sans SC",sans-serif;color:var(--ink2);margin-left:6px}
+.pcard .pt{font-size:14px;color:var(--ink2)}
+.pcard .pd{font-size:14px;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:12px;border-radius:6px;padding:1px 7px;background:var(--bg2);color:var(--ink2);margin-left:4px;vertical-align:1px;font-family:"Noto Sans SC",sans-serif;font-weight:400}
+/* 时间轴 */
+.jump{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}
+.jump button{flex:none}
+.tlbox{position:relative;overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--bg);height:min(72vh,760px);-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.tl{position:relative}
+.tl .band{position:absolute;top:0;bottom:0;opacity:.07}
+.tl .bandl{position:absolute;top:28px;font:700 13px "Noto Serif SC",serif;padding:2px 6px;white-space:nowrap;color:var(--ink2)}
+.tl .axis{position:sticky;top:0;height:26px;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+.tl .axis span{position:absolute;top:4px;font-size:12px;color:var(--ink2);transform:translateX(-50%);white-space:nowrap}
+.tl .grid{position:absolute;top:26px;bottom:0;border-left:1px dashed var(--line)}
+.tl .bar{position:absolute;height:22px;border:0;border-radius:6px;color:#fff;font-size:13px;line-height:22px;padding:0 6px;white-space:nowrap;overflow:hidden;text-align:left}
+.tl .bar.live{border-right:3px dashed rgba(255,255,255,.9)}
+.tl .now{position:absolute;top:26px;bottom:0;border-left:2px solid var(--acc)}
+/* 列表 */
+.rlist{display:flex;flex-direction:column;gap:6px}
+.row{display:grid;grid-template-columns:4px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 0;background:var(--card);text-align:left;width:100%;overflow:hidden}
+.row::before{content:"";align-self:stretch;background:var(--c);margin:-10px 0}
+.row .t{font-weight:700}
+.row .s{font-size:13px;color:var(--ink2);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .y{font-size:13px;color:var(--ink2);text-align:right;white-space:nowrap}
+/* 影响链 */
+.ego{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:10px;align-items:start;margin:12px 0}
+.ego .col{background:var(--bg2);border-radius:14px;padding:10px}
+.ego .col h4{margin:0 0 6px;font-size:15px}
+.ego .me{background:var(--card);border:2px solid var(--c);border-radius:14px;padding:12px;text-align:center}
+.ego .me b{font:900 22px/1.2 "Noto Serif SC",serif;display:block}
+@media(max-width:700px){.ego{grid-template-columns:minmax(0,1fr)}.ego .me{order:-1}}
+.chain{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card);margin:0 0 10px}
+.chain h4{margin:0 0 6px;font-size:17px}
+.chain .steps{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.chain .steps span.ar{color:var(--ink2);font-size:14px}
+.chartbox{position:relative;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.chartel{width:100%;height:540px}
+.mapel{width:100%;height:min(66vh,620px)}
+.loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--ink2);font-size:14px;pointer-events:none}
+.loading.off{display:none}
+/* 思想史 */
+.igantt{display:flex;flex-direction:column;gap:4px;margin:10px 0 16px}
+.igrow{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px;align-items:center;border:0;background:none;padding:0;text-align:left;width:100%;font-size:14px}
+.igrow .tr{position:relative;height:18px;background:var(--bg2);border-radius:4px}
+.igrow .fl{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--c)}
+.igrow .lb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icard{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);border-left:6px solid var(--c);text-align:left;width:100%;display:block;box-shadow:var(--shadow)}
+.icard h4{margin:0;font-size:19px}
+.icard p{margin:6px 0 0;font-size:14px;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* 图表 */
+.chart{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);margin:0 0 14px}
+.chart h3{margin:0 0 4px}
+.bars{display:flex;flex-direction:column;gap:5px;margin-top:10px}
+.brow{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px;border:0;background:none;padding:2px 0;text-align:left;width:100%}
+.brow .lb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brow .tr{height:16px;background:var(--bg2);border-radius:4px;overflow:hidden;display:flex}
+.brow .fl{height:100%;background:var(--c)}
+.brow .v{text-align:right;color:var(--ink2);font-size:13px;font-variant-numeric:tabular-nums}
+.cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-weight:700;background:var(--bg2)}
+td.name button{border:0;background:none;padding:0;font-weight:700;color:var(--acc);text-align:left;min-height:28px}
+.scroll{overflow-x:auto}
+.heat td,.heat th{text-align:center;font-size:13px;padding:6px 4px;white-space:nowrap}
+.heat td:first-child,.heat th:first-child{text-align:left}
+/* 弹窗 */
+#modal{position:fixed;inset:0;z-index:50;display:none;background:rgba(10,12,25,.45);align-items:flex-end;justify-content:center}
+#modal.on{display:flex}
+.sheet{background:var(--bg);width:100%;max-width:760px;max-height:90vh;max-height:90dvh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;box-shadow:0 -6px 30px rgba(0,0,0,.25)}
+@media(min-width:800px){#modal{align-items:center}.sheet{border-radius:18px;max-height:86vh}}
+.shead{display:flex;align-items:center;gap:6px;padding:10px 10px 10px 14px;border-bottom:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px 18px 0 0}
+.shead .ttl{flex:1;font:700 17px "Noto Serif SC",serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shead button{border:1px solid var(--line);background:var(--bg2);border-radius:10px;min-width:44px;min-height:44px;font-size:15px;padding:0 10px}
+.sbody{overflow-y:auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.sbody h2{margin:0}
+.sub{color:var(--ink2);margin:4px 0 10px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.facts div{background:var(--bg2);border-radius:10px;padding:8px 10px;font-size:14px}
+.facts div span{display:block;font-size:12px;color:var(--ink2)}
+.facts div.w{grid-column:1/-1}
+.sbody p{margin:8px 0}
+.sbody ul{padding-left:1.2em;margin:8px 0}
+.sec{margin-top:16px}
+.sec h3{margin:0 0 4px;font-size:17px}
+.impact{background:color-mix(in srgb,var(--c) 10%,var(--bg));border-left:5px solid var(--c);border-radius:10px;padding:10px 14px;margin:14px 0}
+.impact h3{margin:0 0 4px;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:15px}
+.links a.alt{background:var(--bg2);color:var(--ink);border:1px solid var(--line)}
+.nav2{display:flex;gap:8px;margin-top:16px}
+.nav2 button{flex:1;min-height:44px;border:1px solid var(--line);background:var(--bg2);border-radius:10px;font-size:14px;padding:6px 8px}
+.nav2 button:disabled{opacity:.4}
+.note{font-size:13px;color:var(--ink2);background:var(--bg2);border-radius:10px;padding:10px 12px;margin:12px 0}
+.srcs li{margin:6px 0;overflow-wrap:anywhere}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+.en{display:block;font-size:.86em;color:var(--ink2);font-weight:400;font-family:"Noto Sans SC",sans-serif;line-height:1.45;margin-top:2px}
+small.en1{font-size:.78em;color:var(--ink2);font-weight:400;font-family:"Noto Sans SC",sans-serif}
+header.top .wrap{flex-wrap:wrap}
+#langBox{display:flex;gap:4px;flex:none}
+#langBox button,#themeBtn{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:6px 12px;min-height:40px;font-size:14px}
+#langBox button[aria-pressed=true]{background:#fff;color:var(--hd)}
+.hbtns{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+nav.tabs button small{display:block;font-size:11px;line-height:1;opacity:.8}
+.portrait{float:right;width:min(34%,150px);margin:0 0 8px 12px;border-radius:12px;background:var(--bg2);aspect-ratio:3/4;object-fit:cover}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:8px}
+.gallery button{border:0;padding:0;background:var(--bg2);border-radius:10px;overflow:hidden;aspect-ratio:1;display:block}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+#lb{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.88);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:78vh;object-fit:contain;border-radius:8px}
+#lb p{color:#eee;font-size:14px;max-width:700px;margin:10px 0 0;text-align:center}
+#lb button{position:absolute;top:calc(10px + env(safe-area-inset-top));left:10px;min-width:44px;min-height:44px;border-radius:10px;border:0;background:rgba(255,255,255,.2);color:#fff;font-size:15px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px;margin-top:8px}
+.vcard{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.vframe{position:relative;aspect-ratio:16/9;background:#111}
+.vframe iframe,.vframe img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.vframe .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:0;background:rgba(0,0,0,.25);color:#fff;font-size:15px;width:100%;text-decoration:none}
+.vframe .play b{background:#c62828;border-radius:12px;padding:10px 16px}
+.vcard .vt{padding:8px 10px;font-size:14px}
+.vcard .vt span{display:block;font-size:12px;color:var(--ink2)}
+.wikibody{font-size:15px;line-height:1.7}
+.wikibody img{max-width:100%;height:auto}
+.wikibody table{display:block;overflow-x:auto;font-size:13px}
+.wikibody .infobox{float:none;max-width:100%}
+.wikibody figure,.wikibody .thumb{margin:10px 0;max-width:100%}
+.wikibody figcaption,.wikibody .thumbcaption{font-size:13px;color:var(--ink2)}
+.wikibody a{color:var(--acc)}
+.wikibody .mw-editsection,.wikibody .navbox,.wikibody .mw-empty-elt,.wikibody .noprint,.wikibody .metadata,.wikibody style{display:none}
+.wikibody h2{font-size:21px;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.wikibody h3{font-size:18px}
+.egog{width:100%;height:340px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.ev{position:relative;display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 12px;margin:0 0 8px;border-left:6px solid var(--c)}
+.ev .yr{font:700 15px "Noto Serif SC",serif;color:var(--acc)}
+.ev .tt{font-weight:700;margin:2px 0}
+.ev .ds{font-size:14px;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--bg);padding:8px 14px;min-height:44px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+footer{border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:13px;color:var(--ink2)}
+@media(prefers-reduced-motion:no-preference){.sheet{animation:up .22s ease-out}@keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:none;opacity:1}}}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div><h1 data-en="World Thinkers">世界思想家全史</h1><p data-en="From the Axial Age to today: thinkers, philosophers, scientists, and how they changed the world">从轴心时代到今天 · 思想家、哲学家、科学家，以及他们如何改变世界</p></div>
+  <div class="hbtns"><div id="langBox" role="group" aria-label="语言 Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="bi">中+EN</button><button type="button" data-lang="en">EN</button></div><button id="themeBtn" type="button" aria-pressed="false">深色</button></div>
+</div></header>
+<nav class="tabs" aria-label="栏目"><div class="wrap" role="tablist" id="tabs">
+  <button role="tab" data-v="overview" data-en="Overview">总览</button>
+  <button role="tab" data-v="timeline" data-en="Timeline">时间轴</button>
+  <button role="tab" data-v="people" data-en="People">人物</button>
+  <button role="tab" data-v="events" data-en="Events">大事</button>
+  <button role="tab" data-v="fields" data-en="Fields">领域</button>
+  <button role="tab" data-v="regions" data-en="Regions">地区</button>
+  <button role="tab" data-v="influence" data-en="Relations">关系图</button>
+  <button role="tab" data-v="map" data-en="Map">地图</button>
+  <button role="tab" data-v="ideas" data-en="Ideas">思想史</button>
+  <button role="tab" data-v="media" data-en="Videos">影像</button>
+  <button role="tab" data-v="charts" data-en="Charts">图表</button>
+  <button role="tab" data-v="sources" data-en="Sources">资料</button>
+</div></nav>
+<main class="wrap">
+  <section class="view" id="v-overview">
+    <h2 data-en="Three thousand years, four hundred minds that changed the world">三千年，四百位改变世界的头脑</h2>
+    <p class="lead" data-en="From Confucius, the Buddha and Socrates to Newton, Darwin, Einstein and Tu Youyou. Tap any era, person or topic to read their key ideas, major works, and how they changed the world.">从孔子、佛陀、苏格拉底，到牛顿、达尔文、爱因斯坦、屠呦呦。点任意时代、人物或专题，就能读到他们的核心思想、代表作，以及“如何改变世界”。</p>
+    <div class="river" id="river"></div>
+    <div class="stats" id="stats"></div>
+    <h3 data-en="Seven eras">七个时代</h3>
+    <div class="groups" id="eraCards"></div>
+    <h3 data-en="Stories that changed the world">改变世界的故事</h3>
+    <div id="evPick"></div>
+    <h3 data-en="Ideas that changed the world">改变世界的思想潮流</h3>
+    <p class="small" data-en="A few major turning points; see Ideas for the full list.">挑选的几个重大转折，完整列表见“思想史”。</p>
+    <div class="pgrid" id="ideaPick"></div>
+  </section>
+  <section class="view" id="v-timeline">
+    <h2 data-en="Lifespan timeline">人物时间轴</h2>
+    <p class="lead" data-en="Time runs left to right; each bar is one life, coloured by field. Swipe to browse and tap a bar for details. Before 800 BC is compressed, after 1400 is enlarged.">横向是时间，每条色带是一个人的一生，颜色代表领域。左右滑动浏览，点色带看详情。公元前800年以前压缩显示，1400年以后放大显示。</p>
+    <div class="jump" id="tlJump"></div>
+    <div class="tools">
+      <select id="tlField" aria-label="按领域筛选"></select>
+      <select id="tlRegion" aria-label="按地区筛选"></select>
+    </div>
+    <div class="count" id="tlCount"></div>
+    <div class="tlbox" id="tlBox"><div class="tl" id="tl"></div></div>
+    <div class="legend" id="tlLegend"></div>
+  </section>
+  <section class="view" id="v-people">
+    <h2 data-en="All people">全部人物</h2>
+    <p class="lead" data-en="Search names, ideas or works in Chinese or English, e.g. evolution, relativity, Kant; or filter by field, region and era.">可以搜索姓名、外文名、思想或著作，例如“进化”“相对论”“仁”“Kant”，也可以按领域、地区、时代筛选。</p>
+    <div class="tools">
+      <input id="pq" type="search" placeholder="搜索姓名、思想、著作" aria-label="搜索人物">
+      <select id="pf" aria-label="领域"></select>
+      <select id="pr" aria-label="地区"></select>
+      <select id="pe" aria-label="时代"></select>
+      <select id="ps" aria-label="排序"><option value="t">按时间</option><option value="i">影响后人最多</option><option value="g">按寿命</option></select>
+    </div>
+    <div class="count" id="pcount"></div>
+    <div id="pList"></div>
+  </section>
+  <section class="view" id="v-events">
+    <h2 data-en="Events and stories">大事与故事</h2>
+    <p class="lead" data-en="Moments that changed thought, science and society, each told as a short story. Filter by category or era, or search.">改变思想、科学与社会的关键时刻，每件都附一个小故事。可按类别、时代筛选或搜索。</p>
+    <div class="tools"><input id="eq" type="search" placeholder="搜索大事" aria-label="搜索大事"><select id="eEra" aria-label="时代"></select></div>
+    <div class="chips" id="ecats"></div>
+    <div class="count" id="ecount"></div>
+    <div id="evList"></div>
+  </section>
+  <section class="view" id="v-fields">
+    <h2 data-en="By field">按领域</h2>
+    <p class="lead" data-en="Fifteen fields. One person can belong to several: Aristotle is in philosophy, biology and politics.">十五个领域。一个人可以属于多个领域，例如亚里士多德同时属于哲学、生物和政治。点领域名可在“人物”页筛选。</p>
+    <div class="groups" id="fieldCards"></div>
+  </section>
+  <section class="view" id="v-regions">
+    <h2 data-en="By region">按地区</h2>
+    <p class="lead" data-en="Grouped by the present-day region of birth or main work. The small bar shows how each region's people spread over the seven eras.">以出生地或主要活动地的今日地区划分。每张卡片下方的小条显示该地区人物在七个时代的分布。</p>
+    <div class="groups" id="regionCards"></div>
+  </section>
+  <section class="view" id="v-influence">
+    <h2 data-en="Who influenced whom">谁影响了谁</h2>
+    <p class="lead" data-en="Pick a person to see whom they built on, whom they inspired, and their teachers, colleagues, rivals, friends and family.">选一个人，看他继承了谁、启发了谁，以及他的老师、合作者、论敌、朋友和亲人。</p>
+    <p class="small" id="relCount"></p>
+    <div class="tools"><select id="egoSel" aria-label="选择人物"></select></div>
+    <div id="egoG" class="egog"></div>
+    <div class="legend" id="egoLegend"></div>
+    <div class="ego" id="ego"></div>
+    <h3 data-en="Relay of ideas">思想的接力</h3>
+    <p class="small" data-en="Major lines through time; neighbours are not always teacher and student.">沿着时间顺序串起的几条重要脉络，前后两人之间不一定是直接师承。</p>
+    <div id="chains"></div>
+    <h3 data-en="The whole network">关系总图</h3>
+    <div class="seg" id="netMode"><button type="button" data-nm="inf" aria-pressed="true" data-en="Influence">思想影响</button><button type="button" data-nm="rel" aria-pressed="false" data-en="Personal ties">人际关系</button></div>
+    <p class="small" data-en="Ordered left to right by birth, one row per region; bigger dots inspired more people. Pinch to zoom, drag, tap a dot.">从左到右按出生先后排列，每一横行是一个地区，圆点越大表示影响的后人越多。可双指缩放、拖动，点圆点看详情。</p>
+    <div class="chartbox"><div id="net" class="chartel"></div><div class="loading" id="netLoad">关系网加载中…</div></div>
+    <div class="legend" id="netLegend"></div>
+  </section>
+  <section class="view" id="v-map">
+    <h2 data-en="Where they lived">他们生活在哪里</h2>
+    <p class="lead" data-en="Each dot is a person's birthplace or main place of work, coloured by era; diamonds are events. Pinch to zoom, tap for details.">每个点是一位人物的出生地或主要活动地，颜色代表时代；菱形是大事发生地。可双指缩放、拖动，点圆点看详情。</p>
+    <div class="chips" id="mapEra"></div>
+    <div class="chips" id="mapZoom"></div>
+    <div class="chips"><button type="button" class="chip" id="mapLines" aria-pressed="false" data-en="Show influence lines">显示影响连线</button><button type="button" class="chip" id="mapEv" aria-pressed="false" data-en="Show events">显示大事</button></div>
+    <div class="chartbox" style="margin-top:10px"><div id="map" class="mapel"></div><div class="loading" id="mapLoad">地图加载中…</div></div>
+    <div class="count" id="mapCount"></div>
+    <h3 data-en="Places with the most people">人物最多的地点</h3>
+    <div class="chips" id="mapPlaces"></div>
+  </section>
+  <section class="view" id="v-ideas">
+    <h2 data-en="History of ideas">思想史专题</h2>
+    <p class="lead" data-en="28 movements and turning points that changed humanity. The bars show each one's time span; tap a row or card to read more.">28 个改变人类的思想潮流与科学转折。上图是各专题的时间跨度，点任一行或卡片阅读详情。</p>
+    <div class="igantt" id="igantt"></div>
+    <div class="pgrid" id="ideaList"></div>
+  </section>
+  <section class="view" id="v-media">
+    <h2 data-en="Videos">讲解视频</h2>
+    <p class="lead" data-en="Explainer videos from TED-Ed, CrashCourse, The School of Life, PBS, CCTV and others, checked by title and channel. Tap to play here (on the GitHub site) or open on YouTube.">来自 TED-Ed、CrashCourse、The School of Life、PBS、CCTV 等频道的讲解视频，已核对标题和频道。在 GitHub 网站版可直接在页面内播放，在其他地方会打开 YouTube。</p>
+    <div id="vidList"></div>
+  </section>
+  <section class="view" id="v-charts">
+    <h2 data-en="Charts and tables">图表与总表</h2>
+    <p class="lead" data-en="Counts of the people on this page. Eras and centuries use each person's main active years (about 35 years after birth).">按本页收录的人物统计。时代与世纪按人物的主要活动年代（约出生后35年）计算。点条形可打开详情。</p>
+    <div class="chart"><h3 data-en="People per century">各世纪的人物数量</h3><p class="small" data-en="Colour = region">颜色为地区</p><div class="bars" id="c1"></div><div class="legend" id="c1l"></div></div>
+    <div class="cols2">
+      <div class="chart"><h3 data-en="People per field">各领域人数</h3><p class="small" data-en="One person can be in several fields">一人可属多个领域</p><div class="bars" id="c2"></div></div>
+      <div class="chart"><h3 data-en="People per region">各地区人数</h3><div class="bars" id="c3"></div></div>
+      <div class="chart"><h3 data-en="Top 20 most influential">影响后人最多的20位</h3><p class="small" data-en="Number of later people on this page who built on them">按本页影响关系中“被继承”的次数</p><div class="bars" id="c4"></div></div>
+      <div class="chart"><h3 data-en="20 longest lives">最长寿的20位</h3><p class="small" data-en="Excluding approximate dates">不含生卒年为约数者，按年份相减</p><div class="bars" id="c5"></div></div>
+      <div class="chart"><h3 data-en="10 who died young">英年早逝的10位</h3><p class="small" data-en="By year of birth and death">按年份相减</p><div class="bars" id="c6"></div></div>
+      <div class="chart"><h3 data-en="People per era">各时代人数</h3><div class="bars" id="c7"></div></div>
+    </div>
+    <div class="chart"><h3 data-en="Era × field">时代与领域</h3><p class="small" data-en="Darker = more people">每格为该时代该领域的人数，颜色越深人数越多</p><div class="scroll"><table class="heat" id="heat"></table></div></div>
+    <div class="chart"><h3 data-en="Events by category">大事类别</h3><div class="bars" id="c8"></div></div>
+    <h3 data-en="All people table">人物总表</h3>
+    <div class="tools"><select id="tEra" aria-label="时代"></select></div>
+    <div class="scroll"><table id="ptable"><thead><tr><th data-en="Name">姓名</th><th data-en="Dates">生卒</th><th data-en="Region">地区</th><th data-en="Field">领域</th><th data-en="Role">身份</th><th data-en="Main work">代表作</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="view" id="v-sources">
+    <h2 data-en="Sources and notes">资料来源与说明</h2>
+    <div id="srcBody"></div>
+  </section>
+  <footer data-en="Compiled by Claude for study. Ancient dates are often approximate; disputed dates are noted in each pop-up. Check important details against the linked sources.">本页内容由 Claude 整理，供学习参考。古代人物年代多为约数，有争议的年份在人物弹窗中注明；重要细节请以弹窗中的资料链接为准。</footer>
+</main>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mttl">
+  <div class="sheet" id="sheet">
+    <div class="shead" id="shead">
+      <button type="button" id="mBack" aria-label="返回上一项">‹ 返回</button>
+      <div class="ttl" id="mttl"></div>
+      <button type="button" id="mClose" aria-label="关闭">✕</button>
+    </div>
+    <div class="sbody" id="mbody"></div>
+  </div>
+</div>
+<div id="lb" role="dialog" aria-modal="true"><button type="button" id="lbClose" aria-label="关闭">✕</button><img id="lbImg" alt=""><p id="lbCap"></p></div>
+<script src="data-people.js"></script>
+<script src="data-extra.js"></script>
+<script src="data-events.js"></script>
+<script src="data-videos.js"></script>
+<script src="data-ideas-en.js"></script>
+<script src="data-ideas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
